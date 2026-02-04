@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects | Frankvin Luxury Interiors</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Jost', sans-serif; color: #292F36; scroll-behavior: smooth; }
+        h1, h2, h3, h4 { font-family: 'DM Serif Display', serif; }
+
+        /* Modern Filter Navigation */
+        .filter-nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 50px auto;
+            max-width: 900px;
+            padding: 10px;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: none;
+            color: #292F36;
+            padding: 10px 25px;
+            font-size: 15px;
+            font-weight: 500;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn.active {
+            background-color: #292F36;
+            color: #ffffff;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .filter-btn:hover:not(.active) {
+            background-color: #f8f9fa;
+        }
+
+        /* Project Cards */
+        .project-item { transition: all 0.5s ease; }
+        .project-card {
+            border: none;
+            margin-bottom: 40px;
+            overflow: hidden;
+        }
+        .project-card img {
+            height: 400px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 40px 0 40px 0; /* Premium curved design */
+            transition: transform 0.4s ease;
+        }
+        .project-card:hover img {
+            transform: scale(1.03);
+        }
+        .project-info {
+            margin-top: 15px;
+            padding-left: 5px;
+        }
+        .project-category {
+            font-size: 13px;
+            color: #777;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .project-title { font-size: 1.3rem; font-weight: 600; }
+
+        /* Spacing for Anchor Scroll */
+        .project-section-anchor { padding-top: 100px; margin-top: -60px; }
+        
+        /* Consistent Compact Footer */
+        .footer-logo-box {
+            background: white; 
+            padding: 8px; 
+            display: inline-block; 
+            border-radius: 8px; 
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="./assets/images/DCA-Logo1.png" alt="DCA Frankvin" style="max-height: 60px;">
+        </a>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link px-3 active" href="project.html">Projects</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="contactus.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="py-5 text-center" style="background: #F4F0EC;">
+    <div class="container">
+        <h1 class="display-4">Our Projects</h1>
+        <p class="text-muted">Home / Project</p>
+    </div>
+</section>
+
+<div class="container">
+    <div class="filter-nav">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="kitchen">Kitchen</button>
+        <button class="filter-btn" data-filter="wardrobe">Wardrobe</button>
+        <button class="filter-btn" data-filter="furniture">Furniture</button>
+        <button class="filter-btn" data-filter="vanity">Vanity</button>
+        <button class="filter-btn" data-filter="tv">TV Panel & Door</button>
+        <button class="filter-btn" data-filter="bar">Den & Bar</button>
+    </div>
+</div>
+
+<div class="container pb-5">
+    <div class="row g-4">
+        
+        <div id="kitchen-sec" class="col-lg-6 project-item kitchen project-section-anchor">
+            <div class="project-card">
+                <img src="./assets/images/kitchen%201.jpg" alt="Modern Kitchen">
+                <div class="project-info">
+                    <span class="project-category">Kitchen</span>
+                    <h4 class="project-title">Modular Kitchen Solution 1</h4>
+                </div>
+            </div>
+        </div>
+
+        <div id="vanity-sec" class="col-lg-6 project-item vanity project-section-anchor">
+            <div class="project-card">
+                <img src="./assets/images/vanity%201.jpg" alt="Vanity 1">
+                <div class="project-info">
+                    <span class="project-category">Vanity</span>
+                    <h4 class="project-title">Luxury Bathroom Vanity</h4>
+                </div>
+            </div>
+        </div>
+
+        <div id="tv-sec" class="col-lg-6 project-item tv project-section-anchor">
+            <div class="project-card">
+                <img src="./assets/images/TV%20Panel%201.jpg" alt="TV Panel">
+                <div class="project-info">
+                    <span class="project-category">TV Panel & Doors</span>
+                    <h4 class="project-title">Contemporary Entertainment Unit</h4>
+                </div>
+            </div>
+        </div>
+
+        <div id="bar-sec" class="col-lg-6 project-item bar project-section-anchor">
+            <div class="project-card">
+                <img src="./assets/images/Bar%201.jpg" alt="Bar Area">
+                <div class="project-info">
+                    <span class="project-category">Den & Bar Area</span>
+                    <h4 class="project-title">Luxury Home Bar Setup</h4>
+                </div>
+            </div>
+        </div>
+
+        <div id="furniture-sec" class="col-lg-6 project-item furniture project-section-anchor">
+            <div class="project-card">
+                <img src="./assets/images/wooden%20bed%201.jpg" alt="Furniture">
+                <div class="project-info">
+                    <span class="project-category">Furniture</span>
+                    <h4 class="project-title">Bespoke Master Bedroom Bed</h4>
+                </div>
+            </div>
+        </div>
+
+        <div id="wardrobe-sec" class="col-lg-6 project-item wardrobe project-section-anchor">
+            <div class="project-card">
+                <img src="./assets/images/wardrobe%201.jpg" alt="Wardrobe">
+                <div class="project-info">
+                    <span class="project-category">Wardrobe</span>
+                    <h4 class="project-title">Modern Sliding Wardrobe System</h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container text-center">
+        <div class="footer-logo-box">
+            <img src="./assets/images/DCA-Logo1.png" alt="DCA Frankvin" style="height: 45px;">
+        </div>
+        <p class="text-white-50 mb-4" style="font-size: 14px; max-width: 500px; margin: 0 auto;">
+            Mass-premium modular solutions crafted with reliability. <br> 
+            Backed by the legacy of Dharam Chand Aggarwal (est. 1957).
+        </p>
+        <hr class="border-secondary mt-4">
+        <p class="text-white-50 small mb-0">© 2026 Frankvin. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script>
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectItems = document.querySelectorAll('.project-item');
+
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Remove active from all, add to clicked
+            filterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const filterValue = btn.getAttribute('data-filter');
+
+            projectItems.forEach(item => {
+                if (filterValue === 'all' || item.classList.contains(filterValue)) {
+                    item.style.display = 'block';
+                    setTimeout(() => { item.style.opacity = '1'; }, 10);
+                } else {
+                    item.style.opacity = '0';
+                    setTimeout(() => { item.style.display = 'none'; }, 400);
+                }
+            });
+        });
+    });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

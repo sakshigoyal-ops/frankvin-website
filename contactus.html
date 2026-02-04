@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Frankvin Luxury Modular Solutions</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Jost', sans-serif; color: #292F36; scroll-behavior: smooth; }
+        h1, h2, h3, h4 { font-family: 'DM Serif Display', serif; }
+        .nav-link { color: #292F36 !important; font-weight: 500; }
+        
+        /* Banner Section */
+        #ctcp_sec_banner { background: #F4F0EC; padding: 80px 0; text-align: center; }
+
+        /* Sidebar Info Box */
+        .ctcp_info_details { background: #F4F0EC; padding: 40px; border-radius: 30px; height: 100%; }
+        .ctcp_info_details div { margin-bottom: 25px; display: flex; align-items: flex-start; }
+        .ctcp_info_details a, .ctcp_info_details span { 
+            text-decoration: none; color: #292F36; font-size: 16px; margin-left: 15px; 
+        }
+        .ctcp_info_details i { color: #292F36; font-size: 20px; width: 30px; text-align: center; margin-top: 3px; }
+
+        /* Form Inputs */
+        .ctcp_form_inp input, .ctcp_form_message textarea {
+            border: none; border-bottom: 1px solid #292F36; border-radius: 0;
+            padding: 15px 5px; background: transparent;
+        }
+        .ctcp_form_inp input:focus, .ctcp_form_message textarea:focus {
+            box-shadow: none; border-bottom: 2px solid #292F36;
+        }
+
+        /* Buttons Style */
+        .ctcp_form_btn button {
+            color: white; padding: 12px 35px;
+            border-radius: 10px; border: none; margin-top: 10px; font-weight: 600;
+            transition: 0.3s; width: 100%;
+        }
+        .btn-crm { background: #292F36; }
+        .btn-crm:hover { background: #444; }
+        .btn-wa { background: #25D366; }
+        .btn-wa:hover { background: #1da851; }
+
+        .ctcp_map_container { margin-top: 60px; border-radius: 30px; overflow: hidden; height: 450px; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="./assets/images/DCA-Logo1.png" alt="Frankvin Logo" style="max-height: 60px;">
+        </a>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="project.html">Project</a></li>
+                <li class="nav-item"><a class="nav-link px-3 active" href="contactus.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="ctcp_sec_banner">
+    <div class="container">
+        <h1 class="display-4">Contact Us</h1>
+        <p class="text-muted">Home / Contact</p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            
+            <div class="col-lg-4">
+                <div class="ctcp_info_details shadow-sm">
+                    <div>
+                        <i class="fa-regular fa-envelope"></i>
+                        <a href="mailto:info@frankvin.com">info@frankvin.com</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:+918427622699">+91 84276 22699</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Plot No. 109, Industrial Area Phase I, Chandigarh, 160002</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <form id="mainContactForm" action="https://formspree.io/f/xdadqbjl" method="POST" class="row g-4">
+                    <div class="col-md-6 ctcp_form_inp">
+                        <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="col-md-6 ctcp_form_inp">
+                        <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="col-12 ctcp_form_message">
+                        <textarea name="message" class="form-control" rows="4" placeholder="How can Frankvin help you?" required></textarea>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <div class="ctcp_form_btn">
+                            <button type="submit" class="btn-crm">Send to Email/CRM <i class="fa-solid fa-envelope ms-2"></i></button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="ctcp_form_btn">
+                            <button type="button" class="btn-wa" onclick="sendWhatsApp()">Chat on WhatsApp <i class="fa-brands fa-whatsapp ms-2"></i></button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <div class="ctcp_map_container shadow-sm">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.546377317375!2d76.8016447!3d30.7030894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fed1500000001%3A0x6a0f69d2d4808a3!2sPlot%20No.%20109%2C%20Industrial%20Area%20Phase%20I%2C%20Chandigarh%2C%20160002!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-dark text-white pt-5 pb-4 mt-5">
+    <div class="container text-center">
+        <div style="background: white; padding: 10px; display: inline-block; border-radius: 8px; margin-bottom: 15px;">
+            <img src="./assets/images/DCA-Logo1.png" alt="Frankvin Logo" style="height: 45px;">
+        </div>
+        <p class="text-white-50" style="font-size: 14px; max-width: 600px; margin: 0 auto;">
+            Frankvin: Premium modular solutions crafted with reliability and precision.
+        </p>
+        <hr class="mt-4 border-secondary">
+        <p class="text-white-50 small mb-0">© 2026 Frankvin. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script>
+    function sendWhatsApp() {
+        // Get values from the main form
+        const name = document.querySelector('input[name="name"]').value;
+        const email = document.querySelector('input[name="email"]').value;
+        const message = document.querySelector('textarea[name="message"]').value;
+
+        if(!name) {
+            alert("Please enter your name first.");
+            return;
+        }
+
+        const phoneNumber = "918427622699";
+        const text = `*New Inquiry for Frankvin*%0A*Name:* ${name}%0A*Email:* ${email}%0A*Message:* ${message}`;
+        window.open(`https://wa.me/${phoneNumber}?text=${text}`, '_blank');
+    }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Frankvin Luxury Modular Solutions</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Jost', sans-serif; color: #292F36; scroll-behavior: smooth; }
+        h1, h2, h3, h4 { font-family: 'DM Serif Display', serif; }
+        .nav-link { color: #292F36 !important; font-weight: 500; }
+        
+        /* Banner Section */
+        #ctcp_sec_banner { background: #F4F0EC; padding: 80px 0; text-align: center; }
+
+        /* Sidebar Info Box */
+        .ctcp_info_details { background: #F4F0EC; padding: 40px; border-radius: 30px; height: 100%; }
+        .ctcp_info_details div { margin-bottom: 25px; display: flex; align-items: flex-start; }
+        .ctcp_info_details a, .ctcp_info_details span { 
+            text-decoration: none; color: #292F36; font-size: 16px; margin-left: 15px; 
+        }
+        .ctcp_info_details i { color: #292F36; font-size: 20px; width: 30px; text-align: center; margin-top: 3px; }
+
+        /* Form Inputs */
+        .ctcp_form_inp input, .ctcp_form_message textarea {
+            border: none; border-bottom: 1px solid #292F36; border-radius: 0;
+            padding: 15px 5px; background: transparent;
+        }
+        .ctcp_form_inp input:focus, .ctcp_form_message textarea:focus {
+            box-shadow: none; border-bottom: 2px solid #292F36;
+        }
+
+        /* Buttons Style */
+        .ctcp_form_btn button {
+            color: white; padding: 12px 35px;
+            border-radius: 10px; border: none; margin-top: 10px; font-weight: 600;
+            transition: 0.3s; width: 100%;
+        }
+        .btn-crm { background: #292F36; }
+        .btn-crm:hover { background: #444; }
+        .btn-wa { background: #25D366; }
+        .btn-wa:hover { background: #1da851; }
+
+        .ctcp_map_container { margin-top: 60px; border-radius: 30px; overflow: hidden; height: 450px; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="./assets/images/DCA-Logo1.png" alt="Frankvin Logo" style="max-height: 60px;">
+        </a>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link px-3" href="project.html">Project</a></li>
+                <li class="nav-item"><a class="nav-link px-3 active" href="contactus.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="ctcp_sec_banner">
+    <div class="container">
+        <h1 class="display-4">Contact Us</h1>
+        <p class="text-muted">Home / Contact</p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            
+            <div class="col-lg-4">
+                <div class="ctcp_info_details shadow-sm">
+                    <div>
+                        <i class="fa-regular fa-envelope"></i>
+                        <a href="mailto:info@frankvin.com">info@frankvin.com</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:+918427622699">+91 84276 22699</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Plot No. 109, Industrial Area Phase I, Chandigarh, 160002</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <form id="mainContactForm" action="https://formspree.io/f/xdadqbjl" method="POST" class="row g-4">
+                    <div class="col-md-6 ctcp_form_inp">
+                        <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="col-md-6 ctcp_form_inp">
+                        <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="col-12 ctcp_form_message">
+                        <textarea name="message" class="form-control" rows="4" placeholder="How can Frankvin help you?" required></textarea>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <div class="ctcp_form_btn">
+                            <button type="submit" class="btn-crm">Send to Email/CRM <i class="fa-solid fa-envelope ms-2"></i></button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="ctcp_form_btn">
+                            <button type="button" class="btn-wa" onclick="sendWhatsApp()">Chat on WhatsApp <i class="fa-brands fa-whatsapp ms-2"></i></button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <div class="ctcp_map_container shadow-sm">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.546377317375!2d76.8016447!3d30.7030894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fed1500000001%3A0x6a0f69d2d4808a3!2sPlot%20No.%20109%2C%20Industrial%20Area%20Phase%20I%2C%20Chandigarh%2C%20160002!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-dark text-white pt-5 pb-4 mt-5">
+    <div class="container text-center">
+        <div style="background: white; padding: 10px; display: inline-block; border-radius: 8px; margin-bottom: 15px;">
+            <img src="./assets/images/DCA-Logo1.png" alt="Frankvin Logo" style="height: 45px;">
+        </div>
+        <p class="text-white-50" style="font-size: 14px; max-width: 600px; margin: 0 auto;">
+            Frankvin: Premium modular solutions crafted with reliability and precision.
+        </p>
+        <hr class="mt-4 border-secondary">
+        <p class="text-white-50 small mb-0">© 2026 Frankvin. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script>
+    function sendWhatsApp() {
+        // Get values from the main form
+        const name = document.querySelector('input[name="name"]').value;
+        const email = document.querySelector('input[name="email"]').value;
+        const message = document.querySelector('textarea[name="message"]').value;
+
+        if(!name) {
+            alert("Please enter your name first.");
+            return;
+        }
+
+        const phoneNumber = "918427622699";
+        const text = `*New Inquiry for Frankvin*%0A*Name:* ${name}%0A*Email:* ${email}%0A*Message:* ${message}`;
+        window.open(`https://wa.me/${phoneNumber}?text=${text}`, '_blank');
+    }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
